@@ -1,0 +1,412 @@
+[
+  {
+    "name": "Tecate",
+    "lat": 32.563609,
+    "lon": -116.6256752,
+    "imageURL": "https://upload.wikimedia.org/wikipedia/commons/7/73/Kiosco_temprano_por_la_ma%C3%B1ana_%2832618309%29_%28cropped%29.jpg",
+    "description": "PM",
+    "info": null,
+    "categories": [
+      "towns"
+    ],
+    "url": "https://en.wikipedia.org/wiki/Tecate",
+    "id": "baja_tecate"
+  },
+  {
+    "name": "Loreto",
+    "lat": 26.0117564,
+    "lon": -111.3477531,
+    "imageURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Facade_of_Mision_de_Loreto_-_Loreto_-_Baja_California_Sur_-_Mexico_-_02_%2823894942365%29.jpg/1280px-Facade_of_Mision_de_Loreto_-_Loreto_-_Baja_California_Sur_-_Mexico_-_02_%2823894942365%29.jpg",
+    "description": "PM",
+    "info": null,
+    "categories": [
+      "towns",
+      "historic"
+    ],
+    "url": "https://en.wikipedia.org/wiki/Loreto,_Baja_California_Sur",
+    "id": "baja_loreto"
+  },
+  {
+    "name": "Santa Rosalía",
+    "lat": 27.3361939,
+    "lon": -112.2701486,
+    "imageURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Saint_Barbara_Church_in_Santa_Rosalia%2C_Baja_California_Sur%2C_Mexico.jpg/960px-Saint_Barbara_Church_in_Santa_Rosalia%2C_Baja_California_Sur%2C_Mexico.jpg",
+    "description": "PM",
+    "info": null,
+    "categories": [
+      "towns",
+      "historic"
+    ],
+    "url": "https://en.wikipedia.org/wiki/Santa_Rosal%C3%ADa,_Baja_California_Sur",
+    "id": "baja_santa_rosalia"
+  },
+  {
+    "name": "Todos Santos",
+    "lat": 23.4463619,
+    "lon": -110.2265101,
+    "imageURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Plaza_Todos_Santos_BCS_-_panoramio.jpg/1280px-Plaza_Todos_Santos_BCS_-_panoramio.jpg",
+    "description": "PM; Once a Catholic mission, this small town tucked between the ocean and the mountains is now a magical spot for art and history lovers.",
+    "info": null,
+    "categories": [
+      "towns",
+      "art",
+      "historic"
+    ],
+    "url": "https://en.wikipedia.org/wiki/Todos_Santos,_Baja_California_Sur",
+    "id": "baja_todos_santos"
+  },
+  {
+    "name": "Rock Paintings of the Sierra de San Francisco",
+    "lat": 27.6380992,
+    "lon": -113.0697877,
+    "imageURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Pinturas_rupestres_%22El_Rat%C3%B3n%22.JPG/960px-Pinturas_rupestres_%22El_Rat%C3%B3n%22.JPG",
+    "description": "WHS - The Rock Paintings of Sierra de San Francisco comprise prehistoric rock art found in the harsh climate of Baja California, Mexico.\n\nThey are representations of what was once the life of the Cochimi or Guachimis, who lived relatively isolated and developed their own rock art tradition. The paintings were made on the roofs of rock shelters and the walls of the Sierra de San Francisco mountain range. Around 250 rock art sites have been discovered, including huge panels, the so-called Great Murals.\n\nCommunity Perspective: this large site is rarely visited. Els has described what a one-day visit on a day tour involves and enjoyed the scenery the most, while Jarek visited 2 locations by rental car (getting his own permit).",
+    "info": null,
+    "categories": [
+      "archaeological",
+      "unesco",
+      "art"
+    ],
+    "url": "https://whc.unesco.org/en/list/714",
+    "id": "baja_rock_paintings_of_the_sierra_de_san_francisco"
+  },
+  {
+    "name": "Reserva de la Biosfera El Vizcaíno",
+    "lat": 27.5082152,
+    "lon": -113.5728501,
+    "imageURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Big_Spy_Hop%2C_Laguna_San_Ignacio.jpg/960px-Big_Spy_Hop%2C_Laguna_San_Ignacio.jpg",
+    "description": "WHS - The Whale Sanctuary of El Vizcaino comprises the breeding grounds for the North Pacific Grey Whale and also protects other important species.\n\nThe Grey Whale yearly travels in small groups between feeding and breeding grounds over a distance of 16,000-22,000 km. They use the shallow, well-protected lagoons of Ojo de Liebre and San Ignacio to mate, breed and calve. The area also is productive for fish and sees an abundance of wintering bird species.\n\nCommunity Perspective: The season lasts from January to mid-March. You can choose between Guerrero Negro (for Ojo de Liebre) or San Ignacio (for San Ignacio Lagoon) to use as a base: from there, trips on small boats will be on offer to view the whales.",
+    "info": null,
+    "categories": [
+      "nature",
+      "unesco"
+    ],
+    "url": "https://whc.unesco.org/en/list/554",
+    "id": "baja_reserva_de_la_biosfera_el_vizcaino"
+  },
+  {
+    "name": "Parque Nacional Bahía de Loreto",
+    "lat": 25.8553508,
+    "lon": -111.0899528,
+    "imageURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Leones_Marinos_en_Isla_Coronado%2C_Loreto%2C_Baja_california_Sur.jpg/1280px-Leones_Marinos_en_Isla_Coronado%2C_Loreto%2C_Baja_california_Sur.jpg",
+    "description": "WHS - The Islands and Protected Areas of the Gulf of California comprise a stunning coastal and marine landscape.\n\nThe areas include 244 islands and 9 further protected terrestrial and marine areas, located between Baja California and the Mexican State of Sonora. It is home to a third of the world's marine mammal species, including the endemic and critically endangered Vaquita. There are also impressive numbers of resident and migratory birds on the islands such as Blue-footed Booby and Black Storm Petrel.",
+    "info": null,
+    "categories": [
+      "park",
+      "nature",
+      "unesco"
+    ],
+    "url": "https://whc.unesco.org/en/list/1182",
+    "id": "baja_parque_nacional_bahia_de_loreto"
+  },
+  {
+    "name": "Parque Nacional Cabo Pulmo",
+    "lat": 23.436048,
+    "lon": -109.4272267,
+    "imageURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Cabo_Pulmo.jpg/1280px-Cabo_Pulmo.jpg",
+    "description": "WHS - The Islands and Protected Areas of the Gulf of California comprise a stunning coastal and marine landscape.\n\nThe areas include 244 islands and 9 further protected terrestrial and marine areas, located between Baja California and the Mexican State of Sonora. It is home to a third of the world's marine mammal species, including the endemic and critically endangered Vaquita. There are also impressive numbers of resident and migratory birds on the islands such as Blue-footed Booby and Black Storm Petrel.",
+    "info": null,
+    "categories": [
+      "park",
+      "nature",
+      "unesco"
+    ],
+    "url": "https://whc.unesco.org/en/list/1182",
+    "id": "baja_parque_nacional_cabo_pulmo"
+  },
+  {
+    "name": "Playa Balandra",
+    "lat": 24.3216378,
+    "lon": -110.3238169,
+    "imageURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Playa_Balandra_in_La_Paz%2C_Mexico.jpg/1280px-Playa_Balandra_in_La_Paz%2C_Mexico.jpg",
+    "description": "best beach near La Paz, but gets crowded & they cap the number of visitors",
+    "info": null,
+    "categories": [
+      "beaches",
+      "nature"
+    ],
+    "url": "https://en.wikipedia.org/wiki/Playa_Balandra",
+    "id": "baja_playa_balandra"
+  },
+  {
+    "name": "La Mona de Tijuana",
+    "lat": 32.5391336,
+    "lon": -116.9931919,
+    "imageURL": null,
+    "description": "Giant nude woman of Tijuana is also the artist's home. ",
+    "info": null,
+    "categories": [
+      "quirky",
+      "art",
+      "architecture"
+    ],
+    "url": "https://www.atlasobscura.com/places/la-mona-by-armando-garcia",
+    "id": "baja_la_mona_de_tijuana"
+  },
+  {
+    "name": "Old Jai Alai Palace Forum - Entertainment Center",
+    "lat": 32.528661,
+    "lon": -117.035617,
+    "imageURL": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Jai_Alai_Tijuana.jpg",
+    "description": "",
+    "info": null,
+    "categories": [
+      "music",
+      "historic",
+      "architecture"
+    ],
+    "url": "https://www.atlasobscura.com/places/el-foro-antiguo-palacio-jai-alai",
+    "id": "baja_old_jai_alai_palace_forum_entertainment_center"
+  },
+  {
+    "name": "Mercado étnico de la mujer indigena",
+    "lat": 24.1669275,
+    "lon": -110.3029577,
+    "imageURL": null,
+    "description": "",
+    "info": null,
+    "categories": [
+      "market",
+      "shopping",
+      "food"
+    ],
+    "url": null,
+    "id": "baja_mercado_etnico_de_la_mujer_indigena"
+  },
+  {
+    "name": "Baja California Sur Regional Museum",
+    "lat": 24.1596732,
+    "lon": -110.3088637,
+    "imageURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Museo_Regional_de_Antropolog%C3%ADa_e_Historia_de_Baja_California_Sur_2.jpg/1280px-Museo_Regional_de_Antropolog%C3%ADa_e_Historia_de_Baja_California_Sur_2.jpg",
+    "description": "",
+    "info": null,
+    "categories": [
+      "museum",
+      "historic"
+    ],
+    "url": "https://www.inah.gob.mx/museos/museo-regional-de-baja-california-sur",
+    "id": "baja_baja_california_sur_regional_museum"
+  },
+  {
+    "name": "Malecón de La Paz",
+    "lat": 24.1553874,
+    "lon": -110.3227178,
+    "imageURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/La_paz_malecon_1702p1.jpg/1280px-La_paz_malecon_1702p1.jpg",
+    "description": "",
+    "info": null,
+    "categories": [
+      "landmark",
+      "viewpoint"
+    ],
+    "url": null,
+    "id": "baja_malecon_de_la_paz"
+  },
+  {
+    "name": "Isla Espiritu Santo",
+    "lat": 24.467386,
+    "lon": -110.3427968,
+    "imageURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Isla_Esp%C3%ADritu_Santo_and_Isla_Partida_%285378264191%29.jpg/1280px-Isla_Esp%C3%ADritu_Santo_and_Isla_Partida_%285378264191%29.jpg",
+    "description": "snorkel with sea lions",
+    "info": null,
+    "categories": [
+      "nature",
+      "recreation"
+    ],
+    "url": "https://en.wikipedia.org/wiki/Isla_Esp%C3%ADritu_Santo",
+    "id": "baja_isla_espiritu_santo"
+  },
+  {
+    "name": "Museo del Vaquero de las Californias",
+    "lat": 23.8030548,
+    "lon": -110.1082514,
+    "imageURL": null,
+    "description": "This bilingual museum explores the more than 300 years of vaquero history.",
+    "info": null,
+    "categories": [
+      "museum",
+      "historic"
+    ],
+    "url": "https://www.atlasobscura.com/places/museo-del-vaquero-de-las-californias",
+    "id": "baja_museo_del_vaquero_de_las_californias"
+  },
+  {
+    "name": "Santa Rita Hot Springs",
+    "lat": 23.4718575,
+    "lon": -109.8090003,
+    "imageURL": null,
+    "description": "Tucked away in a secluded canyon, this hidden hot spring’s thermal waters have been soothing soakers for generations.",
+    "info": null,
+    "categories": [
+      "nature",
+      "recreation"
+    ],
+    "url": "https://www.atlasobscura.com/places/santa-rita-hot-springs",
+    "id": "baja_santa_rita_hot_springs"
+  },
+  {
+    "name": "Rancho Ecologico Sol De Mayo",
+    "lat": 23.4995437,
+    "lon": -109.7905811,
+    "imageURL": null,
+    "description": "A 40-foot waterfall hidden in a desert oasis.",
+    "info": null,
+    "categories": [
+      "nature",
+      "hiking"
+    ],
+    "url": "https://www.visitloscabos.travel/blog/post/how-to-find-the-internets-favorite-cabo-waterfall/",
+    "id": "baja_rancho_ecologico_sol_de_mayo"
+  },
+  {
+    "name": "Tropic of Cancer",
+    "lat": 23.4478124,
+    "lon": -109.7030977,
+    "imageURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Los_Cabos_-_Tropique_du_Cancer_-_1.jpg/1280px-Los_Cabos_-_Tropique_du_Cancer_-_1.jpg",
+    "description": "This spot along the 23.5 degree north parallel marks the northern boundary of the tropics.",
+    "info": null,
+    "categories": [
+      "landmark"
+    ],
+    "url": "https://www.atlasobscura.com/places/tropic-of-cancer-baja",
+    "id": "baja_tropic_of_cancer"
+  },
+  {
+    "name": "Arch of Cabo San Lucas",
+    "lat": 22.8759577,
+    "lon": -109.8946738,
+    "imageURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Cabo_San_Lucas_Los_Arcos_3.jpg/1280px-Cabo_San_Lucas_Los_Arcos_3.jpg",
+    "description": "A graceful natural rock formation stands astride the point where the Gulf of California meets the Pacific Ocean.",
+    "info": null,
+    "categories": [
+      "landmark",
+      "nature"
+    ],
+    "url": "https://en.wikipedia.org/wiki/Arch_of_Cabo_San_Lucas",
+    "id": "baja_arch_of_cabo_san_lucas"
+  },
+  {
+    "name": "Museum of Natural History in Cabo San Lucas",
+    "lat": 22.8829186,
+    "lon": -109.9146467,
+    "imageURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Museo_de_Historia_Natural_de_Cabo_San_Lucas_Nov_2024_01.jpg/1280px-Museo_de_Historia_Natural_de_Cabo_San_Lucas_Nov_2024_01.jpg",
+    "description": "Fossilized remains tell the story of the region’s past inside this small, unassuming museum.",
+    "info": null,
+    "categories": [
+      "museum"
+    ],
+    "url": "https://en.wikipedia.org/wiki/Museum_of_Natural_History_in_Cabo_San_Lucas",
+    "id": "baja_museum_of_natural_history_in_cabo_san_lucas"
+  },
+  {
+    "name": "Tortugueros Las Playitas A.C.",
+    "lat": 23.4652919,
+    "lon": -110.2566648,
+    "imageURL": null,
+    "description": "volunteer project near Todos Santos moves vulnerable sea turtle nests into a beach greenhouse, then releases the hatchlings around sunset. Olive ridleys are most common, with some critically endangered leatherbacks. Releases run from about mid-November to April or May, and the public can watch",
+    "info": null,
+    "categories": [
+      "nature"
+    ],
+    "url": "https://www.todostortugueros.org/",
+    "id": "baja_tortugueros_las_playitas_a_c"
+  },
+  {
+    "name": "Cactus Sanctuary",
+    "lat": 23.7458624,
+    "lon": -110.112075,
+    "imageURL": null,
+    "description": "quiet reserve near El Triunfo packs a remarkable range of desert plants into an easy walk. It has more than 50 cactus species, some over 500 years old. Go early for birds and softer light. Guides tend to be there only at weekends",
+    "info": null,
+    "categories": [
+      "nature",
+      "park"
+    ],
+    "url": "https://programadestinosmexico.com/que-ver/maravillas-naturales/santuario-de-los-cactus-baja-california-sur.html",
+    "id": "baja_cactus_sanctuary"
+  },
+  {
+    "name": "Museo de la Ballena y Ciencias del Mar",
+    "lat": 24.1475791,
+    "lon": -110.318489,
+    "imageURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Museo_de_la_ballena_y_ciencias_del_mar_02.jpg/1280px-Museo_de_la_ballena_y_ciencias_del_mar_02.jpg",
+    "description": "",
+    "info": null,
+    "categories": [
+      "museum",
+      "nature"
+    ],
+    "url": "https://www.museodelaballena.org/",
+    "id": "baja_museo_de_la_ballena_y_ciencias_del_mar"
+  },
+  {
+    "name": "Centro",
+    "lat": 23.0618439,
+    "lon": -109.6951787,
+    "imageURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Templo_de_San_Jos%C3%A9_del_Cabo_01.JPG/1280px-Templo_de_San_Jos%C3%A9_del_Cabo_01.JPG",
+    "description": "most attractive town centre in Los Cabos and the antidote to Cabo San Lucas. Low, colourful buildings surround leafy Plaza Mijares and its mission church. free Art Walk, held on Thursdays from 5pm to 9pm",
+    "info": null,
+    "categories": [
+      "neighborhood",
+      "historic",
+      "art"
+    ],
+    "url": "https://en.wikipedia.org/wiki/San_Jos%C3%A9_del_Cabo",
+    "id": "baja_centro"
+  },
+  {
+    "name": "Santa Maria Beach",
+    "lat": 22.9304378,
+    "lon": -109.8161811,
+    "imageURL": null,
+    "description": "",
+    "info": null,
+    "categories": [
+      "beaches",
+      "recreation"
+    ],
+    "url": "https://www.visitloscabos.travel/things-to-do/beaches/santa-maria-beach/",
+    "id": "baja_santa_maria_beach"
+  },
+  {
+    "name": "Trajineras Mulegé",
+    "lat": 26.8888758,
+    "lon": -111.9815411,
+    "imageURL": null,
+    "description": "",
+    "info": null,
+    "categories": [
+      "recreation",
+      "nature"
+    ],
+    "url": "https://escapadas.mexicodesconocido.com.mx/que-hacer-en-mulege/",
+    "id": "baja_trajineras_mulege"
+  },
+  {
+    "name": "Chileno Bay Public Beach",
+    "lat": 22.9498124,
+    "lon": -109.8070192,
+    "imageURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Fishes_of_Chileno_-_panoramio.jpg/1280px-Fishes_of_Chileno_-_panoramio.jpg",
+    "description": "",
+    "info": null,
+    "categories": [
+      "beaches",
+      "recreation"
+    ],
+    "url": "https://www.visitloscabos.travel/things-to-do/beaches/chileno-beach/",
+    "id": "baja_chileno_bay_public_beach"
+  },
+  {
+    "name": "Art Walk San Jose Del Cabo",
+    "lat": 23.0624369,
+    "lon": -109.6968217,
+    "imageURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/San_Jos%C3%A9_del_Cabo_%2831852139235%29.jpg/1280px-San_Jos%C3%A9_del_Cabo_%2831852139235%29.jpg",
+    "description": "",
+    "info": null,
+    "categories": [
+      "art",
+      "neighborhood"
+    ],
+    "url": "https://www.visitloscabos.travel/blog/post/san-jose-del-cabo-art-district-art-walk/",
+    "id": "baja_art_walk_san_jose_del_cabo"
+  }
+]
