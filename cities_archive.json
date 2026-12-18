@@ -1,4 +1,100 @@
-[
+[[
+     {
+    "name": "Maine",
+    "url": "https://raw.githubusercontent.com/oriepstein/localStopsTheWorld/refs/heads/main/maine_sights.json",
+    "imageURL": "https://images.unsplash.com/photo-1530123985359-4fd0cce1ea8b?q=80&w=2068&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+  },
+     {
+    "name": "Baja",
+    "url": "https://raw.githubusercontent.com/oriepstein/localStopsTheWorld/refs/heads/main/Baja",
+    "imageURL": "https://images.unsplash.com/photo-1787903370268-71bb7a0ac9b1?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+  },
+     {
+    "name": "Dresden and Saxony",
+    "url": "https://raw.githubusercontent.com/oriepstein/localStopsTheWorld/refs/heads/main/saxony_sights.json",
+    "imageURL": "https://images.unsplash.com/photo-1695512294611-80be329e683b?q=80&w=776&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+  },
+      {
+    "name": "New Jersey",
+    "url": "https://raw.githubusercontent.com/oriepstein/localStopsTheWorld/refs/heads/main/new_jersey_sights.json",
+    "imageURL": "https://images.unsplash.com/photo-1623655892448-f9ae504c2c91?q=80&w=1590&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+  },
+      {
+    "name": "Boston",
+    "url": "https://raw.githubusercontent.com/oriepstein/localStopsTheWorld/refs/heads/main/massachusetts_sights.json",
+    "imageURL": "https://images.unsplash.com/photo-1533568520-763f9dbb390f?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+  },
+      {
+    "name": "Hamburg",
+    "url": "https://raw.githubusercontent.com/oriepstein/localStopsTheWorld/refs/heads/main/hamburg_sights.json",
+    "imageURL": "https://plus.unsplash.com/premium_photo-1733353207482-d85d35635a45?q=80&w=1742&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+  },
+      {
+    "name": "Philadelphia",
+    "url": "https://raw.githubusercontent.com/oriepstein/localStopsTheWorld/refs/heads/main/philadelphia_sights.json",
+    "imageURL": "https://images.unsplash.com/photo-1517009572053-93fb56dfef49?q=80&w=808&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+  },
+    {
+    "name": "Kaliningrad",
+    "url": "https://raw.githubusercontent.com/oriepstein/localStopsTheWorld/refs/heads/main/kaliningrad_sights.json",
+    "imageURL": "https://images.unsplash.com/photo-1699933675214-a965dbaad776?q=80&w=1548&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+  },
+     {
+    "name": "Barcelona",
+    "url": "https://raw.githubusercontent.com/oriepstein/localStopsTheWorld/refs/heads/main/barcelona_sights.json",
+    "imageURL": "https://images.unsplash.com/photo-1628612773214-0d5a10cfcae8?q=80&w=772&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+  },
+     {
+    "name": "Brandenburg and Potsdam",
+    "url": "https://raw.githubusercontent.com/oriepstein/localStopsTheWorld/refs/heads/main/brandenburg_sights.json",
+    "imageURL": "https://images.unsplash.com/photo-1620410312450-de54094959e7?q=80&w=1734&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+  },
+     {
+    "name": "Bronx",
+    "url": "https://raw.githubusercontent.com/oriepstein/localStopsTheWorld/refs/heads/main/bronx_sights.json",
+    "imageURL": "https://images.unsplash.com/photo-1760568374561-20daa630f017?q=80&w=1740&auto=format&fit=crop"
+  },
+      {
+    "name": "Colorado",
+    "url": "https://raw.githubusercontent.com/oriepstein/localStopsTheWorld/refs/heads/main/colorado_denver.json",
+    "imageURL": "https://images.unsplash.com/photo-1602983791420-239cf66a01aa?q=80&w=1548&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+  },
+     {
+    "name": "Manhattan",
+    "url": "https://raw.githubusercontent.com/oriepstein/localStopsTheWorld/refs/heads/main/Manhattan-All",
+    "imageURL": "https://images.unsplash.com/photo-1568515387631-8b650bbcdb90?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+  },
+  {
+    "name": "Seattle",
+    "url": "https://raw.githubusercontent.com/oriepstein/localStopsTheWorld/refs/heads/main/seattle_sights.json",
+    "imageURL": "https://images.unsplash.com/photo-1502175353174-a7a70e73b362?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8c2VhdHRsZXxlbnwwfHwwfHx8MA%3D%3D"
+  },
+  {
+    "name": "Hudson Valley",
+    "url": "https://raw.githubusercontent.com/oriepstein/localStopsTheWorld/refs/heads/main/HudsonValley",
+    "imageURL": "https://images.unsplash.com/photo-1604579230277-ad930b24a9a2?q=80&w=2066&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+  {
+    "name": "Brooklyn",
+    "url": "https://raw.githubusercontent.com/oriepstein/localStopsTheWorld/refs/heads/main/brooklyn_fixed.json",
+    "imageURL": "https://images.unsplash.com/photo-1573261658953-8b29e144d1af?w=800&h=600&fit=crop&crop=center"
+  },
+  {
+    "name": "Queens",
+    "url": "https://raw.githubusercontent.com/oriepstein/localStopsTheWorld/refs/heads/main/queens_localstops.json",
+    "imageURL": "https://images.unsplash.com/photo-1605990403086-e1d686a1359d?q=80&w=1839&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+  {
+    "name": "Berlin",
+    "url": "https://raw.githubusercontent.com/oriepstein/localStopsTheWorld/refs/heads/main/Berlin",
+    "imageURL": "https://images.unsplash.com/photo-1587330979470-3595ac045ab0?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+  {
+    "name": "Connecticut",
+    "url": "https://raw.githubusercontent.com/oriepstein/localStopsTheWorld/refs/heads/main/connecticut.json",
+    "imageURL": "https://images.unsplash.com/photo-1602685877511-06441363b34f?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  }
+]
   {
     "name": "Belgrade",
     "url": "https://raw.githubusercontent.com/oriepstein/localStopsTheWorld/refs/heads/main/belgrade_sights.json"
